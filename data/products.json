@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Mouse",
+    "price": 19.99,
+    "stock_quantity": 50
+  },
+  {
+    "id": 2,
+    "name": "Mechanical Keyboard",
+    "price": 59.99,
+    "stock_quantity": 30
+  }
+]
